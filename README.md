@@ -5,7 +5,10 @@ Identifying the performance metrics that best separate the top 8 winners of each
 By Kanak Somani
    
 **Question**  
- This report attempts to answer what performance metrics best distinguish winners over losers within high end men’s tennis tournaments. Although the original dataset contained all levels of tennis tournaments, only data from Grand Slams and Masters 1000s was chosen. This was mainly done due to the increased prevalence of higher quality players that are found in these tournaments. Furthermore, after this filter was completed, another filter was done to compare top 8 players to the rest of the tournament field. The reason top 8 players were chosen was primarily due to having a large enough sample size so that the data was not severely affected by any outliers. These findings are not to be used in a predictive manner; this is a descriptive, retrospective study only.   
+This report attempts to answer what performance metrics best distinguish winners over losers within high end men’s tennis tournaments. Although the original dataset contained all levels of tennis tournaments, only data from Grand Slams and Masters 1000s was chosen. This was mainly done due to the increased prevalence of higher quality players that are found in these tournaments. Furthermore, after this filter was completed, another filter was done to compare top 8 players to the rest of the tournament field. The reason top 8 players were chosen was primarily due to having a large enough sample size so that the data was not severely affected by any outliers.
+ 
+**Limitations**
+These findings are not to be used in a predictive manner; this is a descriptive, retrospective study only. Although the findings imply a causation or correlation, they are merely attempts to explain the data trend, rather than truly define them.     
 
 
 **Findings**  
