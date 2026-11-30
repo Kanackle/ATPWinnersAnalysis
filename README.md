@@ -3,21 +3,10 @@ Analysis of Winning Players in 20 Years of Professional Men’s Tennis Tournamen
 Identifying the performance metrics that best separate the top 8 winners of each tournament from the rest of field
 
 By Kanak Somani
-
-**Abstract**  
-	This report aims to examine the key performance metrics that are the most consistent indicators of winning across elite men’s tournament matches. This analysis draws on match-level data across all Grand Slams and Masters 1000 tournaments from 2001-2020, which is then scoped down to top 8 player statistics vs the rest of the field. This project originated from an interest to analyze the factors behind the consistent winnings of the ‘Big Four’ tennis players during this time period. Essentially, what made these four players more likely to win, and win consistently, as opposed to the rest of the field. Although this project does not directly answer this original line of questioning, the purpose behind the project has remained the same \-  to analyze which factors contribute to winning.    
-	  
+   
 **Question**  
  This report attempts to answer what performance metrics best distinguish winners over losers within high end men’s tennis tournaments. Although the original dataset contained all levels of tennis tournaments, only data from Grand Slams and Masters 1000s was chosen. This was mainly done due to the increased prevalence of higher quality players that are found in these tournaments. Furthermore, after this filter was completed, another filter was done to compare top 8 players to the rest of the tournament field. The reason top 8 players were chosen was primarily due to having a large enough sample size so that the data was not severely affected by any outliers. These findings are not to be used in a predictive manner; this is a descriptive, retrospective study only.   
 
-**Data Sources and Methodology**  
-The data source used was an ATP matches dataset that spanned 20 years of men’s tournaments results. This dataset spanned all levels of men’s tennis matches \- from amateur to grand slam. The dataset was organized on a per-match, per-tournament basis, where each match of a specific tournament took up 1 row. Once the appropriate filters were utilized, the next step was to establish the metrics to be analyzed. Some metrics were easily accessible, such as aces, break points faced and break points saved. Other metrics had to be computed, either explicitly due to the limitations of the dataset or implicitly using other available metrics. The information in the dataset was written in integer form, which contrasts with the usage of percentages in typical tennis analysis and statistics reports. After all the appropriate metrics were selected and calculated, the dataset was filtered for the winners of the round of 16\. This filter allowed for the comparison of the top 8 players of the selected tournaments versus the remainder of the field. The decision to select top 8 players, as opposed to any other rank, was because any fewer players would significantly amplify outliers and any more players would result in a muted analysis of the average. After filters and metrics were applied, results were first aggregated into a single row per tournament-year, as shown in Image 1\. However, this initial aggregation averaged each match's pre-computed percentage metrics directly — treating every match equally regardless of how many points or serves it actually contained. This produces a biased "average of averages" that doesn't match the true overall percentage across all matches combined. To correct this, a second aggregation was performed: the underlying raw counts (not the percentages) were summed first, and percentage-based metrics were then recalculated from those totals, as shown in Image 2
-
-![First Aggregation of stats](./Chart%20Images/first_aggregation.png)  
-*Image 1*
-
-![Second Aggregation of stats to remove bias](./Chart%20Images/second_aggregation.png)  
-*Image 2*
 
 **Findings**  
 **First serve percentage:**  
